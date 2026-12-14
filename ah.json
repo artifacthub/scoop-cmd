@@ -1,19 +1,19 @@
 {
-    "version": "1.25.0",
+    "version": "1.26.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/artifacthub/hub/releases/download/v1.25.0/ah_1.25.0_windows_amd64.zip",
+            "url": "https://github.com/artifacthub/hub/releases/download/v1.26.0/ah_1.26.0_windows_amd64.zip",
             "bin": [
                 "ah.exe"
             ],
-            "hash": "529acf73e4ae748c5422d60d43a768a7d236c9cef66543bcfcbbd97c3b6dd602"
+            "hash": "becb6fa3a5ff39889d1a7d24f1b440e714474aa39c55302e734f23843c9bb2d0"
         },
         "arm64": {
-            "url": "https://github.com/artifacthub/hub/releases/download/v1.25.0/ah_1.25.0_windows_arm64.zip",
+            "url": "https://github.com/artifacthub/hub/releases/download/v1.26.0/ah_1.26.0_windows_arm64.zip",
             "bin": [
                 "ah.exe"
             ],
-            "hash": "247d8b75a2ff57cb6aa063d66341839826d6ba29e5e4e4416168c5bafc17f440"
+            "hash": "7f164874e6d543169141a3b1f479c52149dcbd6576f41990d3cdefc16d154573"
         }
     },
     "homepage": "https://github.com/artifacthub/hub",
